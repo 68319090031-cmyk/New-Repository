@@ -3,28 +3,141 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>เว็บมหาวิทยาลัยสมุทรสาคร</title>
+  <title>หน้าแรกห้องสมุด</title>
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-<header>
-  <h1>วิทยาลัยสมุทรสาคร</h1>
-  <nav>
-    <ul>
-      <li><a href="#">หน้าแรก</a></li>
-      <li><a href="#">ข่าวประชาสัมพันธ์</a></li>
-      <li><a href="#">ติดต่อเรา</a></li>
-    </ul>
-  </nav>
-</header>
-<main>
-  <section>
-    <h2>ยินดีต้อนรับ</h2>
-    <p>เว็บไซต์นี้จัดทำขึ้นเพื่อการเรียนรู้</p>
-  </section>
-</main>
-<footer>
-  <p>© 2025 วิทยาลัยสมุทรสาคร</p>
-</footer>
+
+<body class="bg-gray-50 min-h-screen flex flex-col">
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-blue-600 to-blue-700 text-white shadow-lg">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold flex items-center gap-2">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+        </svg>
+        ห้องสมุดวิทยาลัย
+      </h1>
+      <nav>
+        <ul class="flex gap-6">
+          <li><a href="index.html" class="hover:text-blue-200 transition font-medium">หน้าแรก</a></li>
+          <li><a href="#" class="hover:text-blue-200 transition font-medium">หนังสือ</a></li>
+          <li><a href="login.html" class="bg-white text-blue-600 px-4 py-2 rounded-lg hover:bg-blue-50 transition font-medium">เข้าสู่ระบบ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-grow">
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-blue-50 to-indigo-100 py-16">
+      <div class="container mx-auto px-4 text-center">
+        <h2 class="text-4xl font-bold text-gray-800 mb-4">ยินดีต้อนรับสู่ห้องสมุดดิจิทัล</h2>
+        <p class="text-xl text-gray-600 mb-8">เว็บไซต์นี้จัดทำขึ้นเพื่อการเรียนรู้และพัฒนาความรู้</p>
+        <div class="flex gap-4 justify-center">
+          <button class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-medium shadow-lg transition">
+            เริ่มค้นหาหนังสือ
+          </button>
+          <button class="bg-white hover:bg-gray-50 text-blue-600 px-8 py-3 rounded-lg font-medium shadow-lg transition border-2 border-blue-600">
+            เรียนรู้เพิ่มเติม
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Books Section -->
+    <section class="py-16">
+      <div class="container mx-auto px-4">
+        <h3 class="text-3xl font-bold text-gray-800 mb-8">หนังสือแนะนำ</h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Book Card 1 -->
+          <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition overflow-hidden">
+            <div class="h-48 bg-gradient-to-br from-purple-400 to-pink-400 flex items-center justify-center">
+              <svg class="w-20 h-20 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+              </svg>
+            </div>
+            <div class="p-6">
+              <h4 class="text-xl font-bold text-gray-800 mb-2">การเขียนโปรแกรมพื้นฐาน</h4>
+              <p class="text-gray-600 mb-4">เรียนรู้พื้นฐานการเขียนโปรแกรมตั้งแต่เริ่มต้นไปจนถึงขั้นสูง พร้อมตัวอย่างโค้ดที่เข้าใจง่าย</p>
+              <div class="flex items-center justify-between">
+                <span class="text-sm text-gray-500">หมวด: เทคโนโลยี</span>
+                <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg transition font-medium">
+                  อ่านเพิ่มเติม
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book Card 2 -->
+          <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition overflow-hidden">
+            <div class="h-48 bg-gradient-to-br from-blue-400 to-cyan-400 flex items-center justify-center">
+              <svg class="w-20 h-20 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+              </svg>
+            </div>
+            <div class="p-6">
+              <h4 class="text-xl font-bold text-gray-800 mb-2">วิทยาศาสตร์เบื้องต้น</h4>
+              <p class="text-gray-600 mb-4">ค้นพบความมหัศจรรย์ของวิทยาศาสตร์ผ่านการทดลองและตัวอย่างจากชีวิตจริง</p>
+              <div class="flex items-center justify-between">
+                <span class="text-sm text-gray-500">หมวด: วิทยาศาสตร์</span>
+                <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg transition font-medium">
+                  อ่านเพิ่มเติม
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book Card 3 -->
+          <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition overflow-hidden">
+            <div class="h-48 bg-gradient-to-br from-orange-400 to-red-400 flex items-center justify-center">
+              <svg class="w-20 h-20 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+              </svg>
+            </div>
+            <div class="p-6">
+              <h4 class="text-xl font-bold text-gray-800 mb-2">ประวัติศาสตร์ไทย</h4>
+              <p class="text-gray-600 mb-4">เรียนรู้ประวัติศาสตร์และวัฒนธรรมไทยอันยาวนานตั้งแต่อดีตจนถึงปัจจุบัน</p>
+              <div class="flex items-center justify-between">
+                <span class="text-sm text-gray-500">หมวด: ประวัติศาสตร์</span>
+                <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg transition font-medium">
+                  อ่านเพิ่มเติม
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="bg-blue-600 text-white py-16">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+          <div>
+            <div class="text-5xl font-bold mb-2">1,500+</div>
+            <div class="text-xl">หนังสือในคลัง</div>
+          </div>
+          <div>
+            <div class="text-5xl font-bold mb-2">500+</div>
+            <div class="text-xl">สมาชิก</div>
+          </div>
+          <div>
+            <div class="text-5xl font-bold mb-2">24/7</div>
+            <div class="text-xl">เปิดให้บริการ</div>
+          </div>
+        </div>
+      </div>  
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-8">
+    <div class="container mx-auto px-4 text-center">
+      <p class="text-lg">© 2025 วิทยาลัย - ห้องสมุดดิจิทัล</p>
+      <p class="text-gray-400 mt-2">พัฒนาเพื่อการศึกษาและการเรียนรู้</p>
+    </div>
+  </footer>
 </body>
 </html>
-<link rel="stylesheet" href="style.css">
